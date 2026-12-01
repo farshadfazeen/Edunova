@@ -1,4 +1,5 @@
-<Project Sdk="Microsoft.NET.Sdk.Web">
-  <PropertyGroup><TargetFramework>net10.0</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings></PropertyGroup>
-  <ItemGroup><PackageReference Include="Microsoft.Data.SqlClient" Version="7.0.4" /></ItemGroup>
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup><TargetFramework>net10.0</TargetFramework><Nullable>enable</Nullable><ImplicitUsings>enable</ImplicitUsings>  <UserSecretsId>417342be-5926-46db-859e-11288a4b0b26</UserSecretsId>
+  </PropertyGroup>
+  <ItemGroup><PackageReference Include="Npgsql" Version="11.0.0" /></ItemGroup>
 </Project>
