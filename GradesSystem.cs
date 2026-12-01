@@ -30,7 +30,7 @@ namespace Student_Management_System
             // Connect the application to the database using sql connection
             // create an object of sql connection class
 
-            SqlConnection sqlcon = new SqlConnection("Data Source=MYASUSI3;Initial Catalog=Student_Management_System;Integrated Security=True");
+            SqlConnection sqlcon = new SqlConnection("Data Source=.\\SQLEXPRESS;Initial Catalog=Student_Management_System;Integrated Security=True");
 
             sqlcon.Open();
 
@@ -72,7 +72,7 @@ namespace Student_Management_System
         {
             courseList.Items.Clear();
 
-            string connectionString = "Data Source=MYASUSI3;Initial Catalog=Student_Management_System;Integrated Security=True";
+            string connectionString = "Data Source=.\\SQLEXPRESS;Initial Catalog=Student_Management_System;Integrated Security=True";
 
             using (SqlConnection sqlcon = new SqlConnection(connectionString))
             {
@@ -135,7 +135,7 @@ namespace Student_Management_System
                 //Connect the application to the database using sql connection
                 //create an object of sql connection class
 
-                SqlConnection sqlcon = new SqlConnection("Data Source=MYASUSI3;Initial Catalog=Student_Management_System;Integrated Security=True");
+                SqlConnection sqlcon = new SqlConnection("Data Source=.\\SQLEXPRESS;Initial Catalog=Student_Management_System;Integrated Security=True");
 
                 sqlcon.Open();
 
@@ -143,7 +143,7 @@ namespace Student_Management_System
                 {
                     String selectedCourse = item.ToString();
 
-                    SqlCommand comand = new SqlCommand("INSERT INTO Grades (Enrollment_ID, Course_ID, Grade values) values (@Enrollment_ID, @Course_ID, @Grade)", sqlcon);
+                    SqlCommand comand = new SqlCommand("INSERT INTO Grades (Enrollment_ID, Course_ID, Grade) values (@Enrollment_ID, @Course_ID, @Grade)", sqlcon);
                     comand.Parameters.AddWithValue("@Enrollment_ID", enrollID);
                     comand.Parameters.AddWithValue("@Course_ID", selectedCourse);
                     comand.Parameters.AddWithValue("@Grade", grade);
@@ -199,7 +199,7 @@ namespace Student_Management_System
                 //Connect the application to the database using sql connection
                 //create an object of sql connection class
 
-                SqlConnection sqlcon = new SqlConnection("Data Source=MYASUSI3;Initial Catalog=Student_Management_System;Integrated Security=True");
+                SqlConnection sqlcon = new SqlConnection("Data Source=.\\SQLEXPRESS;Initial Catalog=Student_Management_System;Integrated Security=True");
 
                 sqlcon.Open();
 
@@ -241,7 +241,7 @@ namespace Student_Management_System
                 //Connect the application to the database using sql connection
                 //create an object of sql connection class
 
-                SqlConnection sqlcon = new SqlConnection("Data Source=MYASUSI3;Initial Catalog=Student_Management_System;Integrated Security=True");
+                SqlConnection sqlcon = new SqlConnection("Data Source=.\\SQLEXPRESS;Initial Catalog=Student_Management_System;Integrated Security=True");
 
                 sqlcon.Open();
 
@@ -278,7 +278,7 @@ namespace Student_Management_System
             // Connect the application to the database using sql connection
             // create an object of sql connection class
 
-            SqlConnection sqlcon = new SqlConnection("Data Source=MYASUSI3;Initial Catalog=Student_Management_System;Integrated Security=True");
+            SqlConnection sqlcon = new SqlConnection("Data Source=.\\SQLEXPRESS;Initial Catalog=Student_Management_System;Integrated Security=True");
 
             sqlcon.Open();
 
@@ -314,7 +314,7 @@ namespace Student_Management_System
             //Connect the application to the database using sql connection
             //create an object of sql connection class
 
-            SqlConnection sqlcon = new SqlConnection("Data Source=MYASUSI3;Initial Catalog=Student_Management_System;Integrated Security=True");
+            SqlConnection sqlcon = new SqlConnection("Data Source=.\\SQLEXPRESS;Initial Catalog=Student_Management_System;Integrated Security=True");
 
 
             //open the connection
@@ -346,7 +346,7 @@ namespace Student_Management_System
             //Connect the application to the database using sql connection
             //create an object of sql connection class
 
-            SqlConnection sqlcon = new SqlConnection("Data Source=MYASUSI3;Initial Catalog=Student_Management_System;Integrated Security=True");
+            SqlConnection sqlcon = new SqlConnection("Data Source=.\\SQLEXPRESS;Initial Catalog=Student_Management_System;Integrated Security=True");
 
 
             //open the connection
@@ -378,7 +378,7 @@ namespace Student_Management_System
             //Connect the application to the database using sql connection
             //create an object of sql connection class
 
-            SqlConnection sqlcon = new SqlConnection("Data Source=MYASUSI3;Initial Catalog=Student_Management_System;Integrated Security=True");
+            SqlConnection sqlcon = new SqlConnection("Data Source=.\\SQLEXPRESS;Initial Catalog=Student_Management_System;Integrated Security=True");
 
 
             //open the connection

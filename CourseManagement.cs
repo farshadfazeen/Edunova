@@ -29,7 +29,7 @@ namespace Student_Management_System
         //Connect the application to the database using sql connection
         //create an object of sql connection class
 
-        SqlConnection sqlcon = new SqlConnection("Data Source=MYASUSI3;Initial Catalog=Student_Management_System;Integrated Security=True");
+        SqlConnection sqlcon = new SqlConnection("Data Source=.\\SQLEXPRESS;Initial Catalog=Student_Management_System;Integrated Security=True");
 
 
         //open the connection
@@ -81,7 +81,7 @@ namespace Student_Management_System
                 //Connect the application to the database using sql connection
                 //create an object of sql connection class
 
-                SqlConnection sqlcon = new SqlConnection("Data Source=MYASUSI3;Initial Catalog=Student_Management_System;Integrated Security=True");
+                SqlConnection sqlcon = new SqlConnection("Data Source=.\\SQLEXPRESS;Initial Catalog=Student_Management_System;Integrated Security=True");
 
 
                 //open the connection
@@ -136,7 +136,7 @@ namespace Student_Management_System
                 //Connect the application to the database using sql connection
                 //create an object of sql connection class
 
-                SqlConnection sqlcon = new SqlConnection("Data Source=MYASUSI3;Initial Catalog=Student_Management_System;Integrated Security=True");
+                SqlConnection sqlcon = new SqlConnection("Data Source=.\\SQLEXPRESS;Initial Catalog=Student_Management_System;Integrated Security=True");
 
 
                 //open the connection
@@ -185,7 +185,7 @@ namespace Student_Management_System
                 //Connect the application to the database using sql connection
                 //create an object of sql connection class
 
-                SqlConnection sqlcon = new SqlConnection("Data Source=MYASUSI3;Initial Catalog=Student_Management_System;Integrated Security=True");
+                SqlConnection sqlcon = new SqlConnection("Data Source=.\\SQLEXPRESS;Initial Catalog=Student_Management_System;Integrated Security=True");
 
 
                 //open the connection
@@ -235,7 +235,7 @@ namespace Student_Management_System
             //Connect the application to the database using sql connection
             //create an object of sql connection class
 
-            SqlConnection sqlcon = new SqlConnection("Data Source=MYASUSI3;Initial Catalog=Student_Management_System;Integrated Security=True");
+            SqlConnection sqlcon = new SqlConnection("Data Source=.\\SQLEXPRESS;Initial Catalog=Student_Management_System;Integrated Security=True");
 
 
             //open the connection
@@ -275,7 +275,7 @@ namespace Student_Management_System
             //Connect the application to the database using sql connection
             //create an object of sql connection class
 
-            SqlConnection sqlcon = new SqlConnection("Data Source=MYASUSI3;Initial Catalog=Student_Management_System;Integrated Security=True");
+            SqlConnection sqlcon = new SqlConnection("Data Source=.\\SQLEXPRESS;Initial Catalog=Student_Management_System;Integrated Security=True");
 
 
             //open the connection
