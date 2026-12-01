@@ -83,72 +83,68 @@ and connected to a Supabase PostgreSQL database.
 
 ---
 
-## Application Preview
+## Application Showcase
 
 <div align="center">
 
 <table>
   <tr>
-    <td width="50%" align="center">
-      <strong>01 — Login & Authentication</strong>
-      <br/><br/>
+    <td width="58%" rowspan="3" align="center" valign="middle">
+      <h3>EduNova — Login Experience</h3>
       <a href="https://edunova-farshad.duckdns.org">
         <img width="100%" alt="EduNova Login" src="https://github.com/user-attachments/assets/c49dd64c-2bfb-40e8-8a73-999c1aafcf38"/>
       </a>
-    </td>
-    <td width="50%" align="center">
-      <strong>02 — Academic Dashboard</strong>
+      <br/><br/>
+      <strong>Modern Academic Management Platform</strong>
+      <br/>
+      Authentication · Responsive UI · Cloud Infrastructure
       <br/><br/>
       <a href="https://edunova-farshad.duckdns.org">
-        <img width="100%" alt="EduNova Dashboard" src="https://github.com/user-attachments/assets/f2e3ae90-744e-4f1c-a47c-0e651c028568"/>
+        <img src="https://img.shields.io/badge/LAUNCH_EDUNOVA-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
       </a>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <strong>03 — Student Management</strong>
-      <br/><br/>
-      <a href="https://edunova-farshad.duckdns.org">
-        <img width="100%" alt="Student Management" src="https://github.com/user-attachments/assets/9601a9c1-17d9-4ec7-8fd2-ec92aea9fd48"/>
-      </a>
+    <td width="21%" align="center">
+      <strong>Dashboard</strong>
+      <br/>
+      <img width="100%" alt="Dashboard" src="https://github.com/user-attachments/assets/f2e3ae90-744e-4f1c-a47c-0e651c028568"/>
     </td>
-    <td width="50%" align="center">
-      <strong>04 — Course Management</strong>
-      <br/><br/>
-      <a href="https://edunova-farshad.duckdns.org">
-        <img width="100%" alt="Course Management" src="https://github.com/user-attachments/assets/82032419-85d5-4864-bfba-8d88d7d4a3f7"/>
-      </a>
+    <td width="21%" align="center">
+      <strong>Students</strong>
+      <br/>
+      <img width="100%" alt="Students" src="https://github.com/user-attachments/assets/9601a9c1-17d9-4ec7-8fd2-ec92aea9fd48"/>
     </td>
   </tr>
   <tr>
-    <td width="50%" align="center">
-      <strong>05 — Enrollment Management</strong>
-      <br/><br/>
-      <a href="https://edunova-farshad.duckdns.org">
-        <img width="100%" alt="Enrollment Management" src="https://github.com/user-attachments/assets/1a089808-9d73-4660-9edb-d84c49f20858"/>
-      </a>
+    <td align="center">
+      <strong>Courses</strong>
+      <br/>
+      <img width="100%" alt="Courses" src="https://github.com/user-attachments/assets/82032419-85d5-4864-bfba-8d88d7d4a3f7"/>
     </td>
-    <td width="50%" align="center">
-      <strong>06 — Academic Grading System</strong>
-      <br/><br/>
-      <a href="https://edunova-farshad.duckdns.org">
-        <img width="100%" alt="Academic Grading System" src="https://github.com/user-attachments/assets/ac93e112-9b8e-4271-ada5-dae882fca213"/>
-      </a>
+    <td align="center">
+      <strong>Enrollments</strong>
+      <br/>
+      <img width="100%" alt="Enrollments" src="https://github.com/user-attachments/assets/1a089808-9d73-4660-9edb-d84c49f20858"/>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <strong>Academic Grading System</strong>
+      <br/>
+      <img width="75%" alt="Grades" src="https://github.com/user-attachments/assets/ac93e112-9b8e-4271-ada5-dae882fca213"/>
     </td>
   </tr>
 </table>
 
 <br/>
 
-<a href="https://edunova-farshad.duckdns.org">
-  <img src="https://img.shields.io/badge/EXPLORE_LIVE_APPLICATION-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
-</a>
-
-<p>
-  Modern Interface · Responsive Design · Cloud Database · Live Deployment
-</p>
+<img src="https://img.shields.io/badge/6-Application_Pages-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/4-Database_Entities-6366F1?style=flat-square"/>
+<img src="https://img.shields.io/badge/Architecture-Full_Stack-EC4899?style=flat-square"/>
+<img src="https://img.shields.io/badge/Deployment-AWS_Cloud-FF9900?style=flat-square"/>
 
 </div>
+
+---
 
 ---
 
