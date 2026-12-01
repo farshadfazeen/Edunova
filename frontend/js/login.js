@@ -1,0 +1,5 @@
+'use strict';
+const form=document.querySelector('#loginForm'),pw=document.querySelector('#password'),show=document.querySelector('#show'),msg=document.querySelector('#message');
+function visibility(v){pw.type=v?'text':'password';show.textContent=v?'Hide':'Show';show.setAttribute('aria-pressed',String(v));}
+show.onclick=()=>visibility(pw.type==='password');form.onreset=()=>{visibility(false);msg.hidden=true;};
+form.onsubmit=async e=>{e.preventDefault();msg.hidden=true;const btn=form.querySelector('[type=submit]');btn.disabled=true;btn.textContent='Signing in…';try{const r=await fetch('/api/auth/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(form)))});if(!r.ok)throw Error(r.status===401?'Incorrect username or password.':'Login service unavailable. Start EduNova with the C# server.');location.replace('dashboard.html');}catch(e){msg.textContent=e.message;msg.hidden=false;}finally{btn.disabled=false;btn.textContent='Sign in';}};
