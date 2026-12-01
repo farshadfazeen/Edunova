@@ -83,6 +83,75 @@ and connected to a Supabase PostgreSQL database.
 
 ---
 
+## Application Preview
+
+<div align="center">
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <strong>01 — Login & Authentication</strong>
+      <br/><br/>
+      <a href="https://edunova-farshad.duckdns.org">
+        <img width="100%" alt="EduNova Login" src="https://github.com/user-attachments/assets/c49dd64c-2bfb-40e8-8a73-999c1aafcf38"/>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <strong>02 — Academic Dashboard</strong>
+      <br/><br/>
+      <a href="https://edunova-farshad.duckdns.org">
+        <img width="100%" alt="EduNova Dashboard" src="https://github.com/user-attachments/assets/f2e3ae90-744e-4f1c-a47c-0e651c028568"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <strong>03 — Student Management</strong>
+      <br/><br/>
+      <a href="https://edunova-farshad.duckdns.org">
+        <img width="100%" alt="Student Management" src="https://github.com/user-attachments/assets/9601a9c1-17d9-4ec7-8fd2-ec92aea9fd48"/>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <strong>04 — Course Management</strong>
+      <br/><br/>
+      <a href="https://edunova-farshad.duckdns.org">
+        <img width="100%" alt="Course Management" src="https://github.com/user-attachments/assets/82032419-85d5-4864-bfba-8d88d7d4a3f7"/>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <strong>05 — Enrollment Management</strong>
+      <br/><br/>
+      <a href="https://edunova-farshad.duckdns.org">
+        <img width="100%" alt="Enrollment Management" src="https://github.com/user-attachments/assets/1a089808-9d73-4660-9edb-d84c49f20858"/>
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <strong>06 — Academic Grading System</strong>
+      <br/><br/>
+      <a href="https://edunova-farshad.duckdns.org">
+        <img width="100%" alt="Academic Grading System" src="https://github.com/user-attachments/assets/ac93e112-9b8e-4271-ada5-dae882fca213"/>
+      </a>
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+<a href="https://edunova-farshad.duckdns.org">
+  <img src="https://img.shields.io/badge/EXPLORE_LIVE_APPLICATION-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+</a>
+
+<p>
+  Modern Interface · Responsive Design · Cloud Database · Live Deployment
+</p>
+
+</div>
+
+---
+
 ## Key Features
 
 | Module | Functionality |
